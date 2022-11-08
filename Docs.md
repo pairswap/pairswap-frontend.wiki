@@ -1,5 +1,9 @@
 ## KO Exchange DEX
 
+- IP:
+  - Dev: 143.110.153.236
+  - Staging: 18.212.183.4
+
 - Tech stacks: `NextJs` `React` `EtherJS` `Ethereum` `Cardano` `Solana`.
 - Supported chains (testnet): ETH-based chains (Polygon, BSC, Fantom, Avalanche, Goerli), Cardano, Solana.
 - Supported tokens (testnet): TIGER, KANGAROO, MOUSE, MONKEY, BUNNY, ADA.
