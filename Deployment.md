@@ -12,6 +12,7 @@
 | Leaderboard Backend      | 164.92.105.211 | 64.227.110.148  |
 
 #### KO Exchange Dex (docker)
+https://github.com/pairswap/pairswap-frontend
 
 ```bash
 docker rm -vf $(docker ps -aq)
@@ -21,6 +22,7 @@ docker run -p 3000:3000 devsisunetwork/ko-exchange
 ```
 
 #### KO Exchange Docs (static build)
+https://github.com/pairswap/docs
 
 ```bash
 cd docs
@@ -28,6 +30,7 @@ yarn build
 ```
 
 #### KO Exchange Landing page (static build)
+https://github.com/pairswap/landing-page
 
 ```bash
 cd landing-page
@@ -35,6 +38,7 @@ yarn build
 ```
 
 #### KO Exchange Faucet (static build + pm2)
+https://github.com/pairswap/faucet
 
 ```bash
 cd code/faucet
@@ -43,28 +47,32 @@ pm2 start yarn --name faucet -- start     # run server
 pm2 restart faucet                        # restart server
 ```
 
-#### Proxy (screen)
+#### KO Exchange Backend (screen)
+https://github.com/pairswap/pairswap-be
 
 ```bash
 screen -R proxy
 go run cmd/server/main.go
 ```
 
-#### Sisu Landing page (static build)
+#### Sisu Website Landing page (static build)
+https://github.com/visopsys/sisu-website
 
 ```bash
 cd code/sisu-website
 yarn build
 ```
 
-#### Sisu Admin (static build)
+#### Sisu Website Admin (static build)
+https://github.com/sisu-network/sisu-admin
 
 ```bash
 cd code/sisu-admin
 yarn build
 ```
 
-#### Leaderboard Backend (pm2)
+#### Sisu Website Backend (pm2)
+https://github.com/sisu-network/sisu-website-backend
 
 ```bash
 cd code/sisu-website-backend
